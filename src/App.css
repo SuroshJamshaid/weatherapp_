@@ -1,0 +1,170 @@
+/* ---------------- Dynamic Backgrounds ---------------- */
+.default-bg {
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+}
+.sunny-bg {
+  background: linear-gradient(to right, #fddb92, #d1fdff);
+}
+.cloudy-bg {
+  background: linear-gradient(to right, #bdc3c7, #2c3e50);
+}
+.rainy-bg {
+  background: linear-gradient(to right, #4e54c8, #8f94fb);
+}
+.snowy-bg {
+  background: linear-gradient(to right, #e6f0ff, #ffffff);
+}
+.night-bg {
+  background: linear-gradient(to right, #0f2027, #2c5364);
+}
+
+/* ---------------- Reset ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ---------------- Main App Container ---------------- */
+.app {
+  padding: 25px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transition: background 0.8s ease;
+}
+
+h1 {
+  margin-bottom: 18px;
+  color: #333;
+}
+
+/* ---------------- Search Section ---------------- */
+.search {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+input {
+  flex: 1 1 60%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 14px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #357abd;
+}
+
+/* ---------------- Error Message ---------------- */
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* ---------------- Fade-in Animation ---------------- */
+.fade-in {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------- Current Weather ---------------- */
+.current-weather {
+  margin-top: 20px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+}
+
+.current-temp {
+  font-size: 20px;
+  margin-top: 6px;
+  color: #444;
+}
+
+.current-weather img {
+  margin: 10px 0;
+}
+
+/* ---------------- Forecast ---------------- */
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.forecast-card {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 14px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.forecast-card:hover {
+  background: rgba(255, 255, 255, 1);
+}
+
+/* ---------------- Hover Scale ---------------- */
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- Forecast Text ---------------- */
+.date {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.temp-range {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Make the title clickable */
+.clickable-title {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.clickable-title:hover {
+  color: #4a90e2;
+}
